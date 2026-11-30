@@ -1,5 +1,12 @@
 using UnityEngine;
 using UnityEngine.UIElements;
+<<<<<<< Updated upstream
+=======
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
+using System.Collections;
+using UnityEngine.Networking;
+>>>>>>> Stashed changes
 
 public class HistoryUIController : MonoBehaviour
 {
