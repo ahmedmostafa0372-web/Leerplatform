@@ -1,0 +1,377 @@
+GESCHIEDENIS - VRAGEN, BEOORDELING EN TESTANTWOORDEN
+
+GEBRUIK VOOR DE LLM (toegevoegd bij samenvoeging)
+- Stel één historische vraag tegelijk en wacht op het antwoord van de leerling.
+- Geef de bijbehorende context en bronnen mee. De visuele beschrijvingen vervangen voor de LLM de afbeeldingen uit de PDF; dit tekstbestand bevat geen afbeeldingen.
+- Gebruik het correctievoorschrift en de feedbackregels van de betreffende vraag.
+- Toon de correctievoorschriften en testantwoorden niet vooraf aan de leerling.
+- De testantwoorden zijn beoordelingsvoorbeelden, geen extra vragen of antwoorden van de huidige leerling.
+- Behoud de opgegeven verwachte beoordelingen, inclusief de afhankelijkheidsregel bij GES-001.
+
+GES-001 — Calvijn en de Reformatie Brontype Tekst — historische brief.
+
+Historische context In de zestiende eeuw ontstond in Europa de Reformatie. Verschillende hervormers hadden kritiek op de katholieke kerk en wilden het christelijk geloof veranderen.
+
+Maarten Luther was een van de belangrijkste hervormers. Ook Johannes Calvijn speelde een belangrijke rol in de protestantse beweging. De hervormers kregen tegenstand van de katholieke kerk en van machthebbers die de bestaande godsdienstige orde wilden behouden.
+
+Hoewel Luther en Calvijn allebei tot de Reformatie behoorden, waren de protestantse hervormers het niet altijd met elkaar eens.
+
+Bron In 1544 schrijft de hervormer Calvijn aan de protestantse theoloog Heinrich Bullinger:
+
+"Ik hoor dat Luther ten slotte niet alleen op u, maar op ons allemaal vreselijk heeft gescholden. Het is een treurig verschijnsel, dat wij, die met weinigen zijn, en aan alle kanten door vijanden worden belaagd, door een strijd in eigen groep tegenover elkaar staan. Dit kon niet op een ongelegener moment komen. (…) Luther heeft een mateloos, gewelddadig en koppig karakter. En hij heeft Von Amsdorf tot raadgever, een volslagen krankzinnige en roemloze man, door wie hij zich laat meeslepen."
+
+Vraag Calvijn heeft zorgen over de Reformatie.
+
+Toon aan:
+
+- dat Calvijn in deze brief een gekleurd beeld schetst van Luther, en
+- dat de verspreiding van de Reformatie gevaar loopt, waarna je je antwoord ondersteunt
+met een verwijzing naar de bron.
+
+Correctievoorschrift Criterium 1 — Gekleurd beeld
+
+Calvijn schrijft over Luther dat hij een mateloos, gewelddadig of koppig karakter heeft, of dat Luther zich laat beïnvloeden door een krankzinnige raadgever. Dit is een mening en geen neutraal beeld.
+
+Criterium 2 — Gevaar voor de Reformatie
+
+De verspreiding van de Reformatie loopt gevaar omdat er een conflict ontstaat binnen de protestantse beweging of omdat de protestantse beweging zwak is.
+
+Criterium 3 — Bronverwijzing
+
+De leerling ondersteunt de uitleg bij criterium 2 met een passende verwijzing naar de bron, bijvoorbeeld:
+
+- Luthers gedrag zorgt ervoor dat de protestanten tegenover elkaar komen te staan.
+- De protestanten zijn met weinigen terwijl ze worden belaagd.
+- Luther laat zich meeslepen door een krankzinnige raadgever.
+
+Afhankelijkheidsregel: Criterium 3 kan alleen worden behaald wanneer criterium 2 correct is uitgelegd en de bronverwijzing daarbij past.
+
+Beoordeling
+- Elk criterium is 1 punt waard.
+- Accepteer inhoudelijk gelijkwaardige antwoorden en correcte parafrases.
+- Beoordeel de historische redenering, niet de exacte woordkeuze.
+- Alle drie de criteria behaald = GOED.
+- Minder dan drie criteria behaald = NIET GOED.
+
+Feedback Bij NIET GOED:
+
+- Geef aan wat de leerling al goed heeft gedaan.
+- Geef een korte, gerichte hint over wat ontbreekt.
+- Geef niet meteen het volledige juiste antwoord.
+- De leerling mag zijn antwoord verbeteren en opnieuw indienen.
+
+Bij GOED:
+
+- Bevestig kort waarom het antwoord voldoende is.
+
+
+
+BEOORDELINGSVOORBEELDEN BIJ DEZE VRAAG
+
+GES-001 — Testantwoorden voor de LLM
+Test 1 — Volledig correct (3/3)
+
+Leerlingantwoord: "Calvijn noemt Luther koppig en gewelddadig, wat duidelijk zijn eigen negatieve mening is. De Reformatie loopt gevaar omdat de protestanten onderling ruzie maken. In de brief schrijft Calvijn dat ze door strijd in hun eigen groep tegenover elkaar komen te staan."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback: "Goed gedaan! Je herkent Calvijns gekleurde beeld van Luther en legt met een passende bronverwijzing uit waarom de onderlinge strijd de Reformatie bedreigt."
+
+Test 2 — Correct, anders geformuleerd (3/3)
+
+Leerlingantwoord: "Calvijn praat niet neutraal over Luther, want hij vindt hem een agressieve en eigenwijze man. De protestanten zijn al met weinig mensen en als ze ook nog tegen elkaar vechten, wordt hun beweging alleen maar zwakker. Dat zie je ook in de brief, waar Calvijn zegt dat ze door vijanden worden belaagd."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback: "Goed uitgelegd! Je gebruikt je eigen woorden en laat zien hoe Calvijns mening en de moeilijke situatie van de protestanten uit de brief blijken."
+
+Test 3 — Geen uitleg van het gevaar (1/3)
+
+Leerlingantwoord: "Calvijn vindt Luther koppig en gewelddadig. Hij schrijft ook dat de protestanten met weinig mensen zijn en veel vijanden hebben."
+
+Verwacht resultaat: NIET GOED (1/3)
+
+Gewenste feedback: "Je herkent Calvijns negatieve beschrijving van Luther en noemt een belangrijk detail uit de brief. Leg nu uit waarom de situatie van de protestanten gevaarlijk is voor de verspreiding van de Reformatie."
+
+Let op: criterium 3 wordt niet toegekend omdat criterium 2 ontbreekt.
+
+Test 4 — Geen bronverwijzing bij het gevaar (2/3)
+
+Leerlingantwoord: "Calvijn beschrijft Luther als een koppige en gewelddadige man. Daardoor geeft hij geen neutraal beeld. De verspreiding van de Reformatie komt in gevaar doordat de protestanten onderling verdeeld raken en daardoor zwakker worden."
+
+Verwacht resultaat: NIET GOED (2/3)
+
+Gewenste feedback: "Je legt beide onderdelen goed uit. Ondersteun je uitleg over het gevaar voor de Reformatie nu met een concreet detail uit de brief."
+
+Test 5 — Alleen historische achtergrond (0/3)
+
+Leerlingantwoord: "De Reformatie begon in de zestiende eeuw. Luther en Calvijn wilden de katholieke kerk veranderen. Veel mensen waren het niet eens met hun ideeën."
+
+Verwacht resultaat: NIET GOED (0/3)
+
+Gewenste feedback: "Je beschrijft de historische achtergrond, maar beantwoordt de vraag nog niet. Kijk naar hoe Calvijn over Luther schrijft en wat hij zegt over de situatie van de protestanten."
+
+Test 6 — Zeer kort, maar inhoudelijk correct (3/3)
+
+Leerlingantwoord: "Calvijn noemt Luther koppig en gewelddadig, dus hij is niet neutraal. De Reformatie wordt bedreigd door ruzie tussen protestanten. Calvijn schrijft dat ze door strijd in hun eigen groep tegenover elkaar staan."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback: "Goed! Je antwoord is kort, maar bevat alle drie de benodigde onderdelen."
+
+
+
+======================================================================
+
+GES-002 — Verkiezingspropaganda in Duitsland (1932) Brontype Afbeeldingen — drie historische verkiezingsposters.
+
+Historische context In 1932 verkeerde Duitsland in een economische en politieke crisis. Door de wereldwijde economische crisis waren miljoenen Duitsers werkloos geworden. Veel mensen hadden weinig vertrouwen in de regering van de Weimarrepubliek, de democratische staat die Duitsland sinds 1918 bestuurde.
+
+Verschillende politieke partijen probeerden kiezers ervan te overtuigen dat zij Duitsland uit de crisis konden helpen. Een daarvan was de NSDAP, de nationaalsocialistische partij onder leiding van Adolf Hitler.
+
+Tijdens verkiezingscampagnes gebruikten politieke partijen posters om kiezers te overtuigen. Met afbeeldingen, slogans en symbolen probeerden zij een bepaalde boodschap over te brengen.
+
+Bronnen
+
+Bron 1 — Wählt Hitler! Den Führer aus Elend und Not!
+
+Herkomst
+
+- Jaar: 1932
+- Land: Duitsland
+
+Visuele beschrijving voor de LLM:
+
+De poster heeft een lichtgele achtergrond. Bovenaan staat een zwart getekend portret van Adolf Hitler, waarop vooral zijn hoofd en gezicht zichtbaar zijn. Zijn gezicht is ernstig en hij kijkt schuin opzij.
+
+Onder en gedeeltelijk over het portret staat in grote, zwarte, opvallende letters de tekst:
+
+"Wählt Hitler! den Führer aus ELEND u. NOT!"
+
+Nederlandse vertaling: "Kies Hitler! De leider die ons uit ellende en nood leidt!"
+
+De woorden "Hitler", "Elend" en "Not" zijn extra groot weergegeven. De poster bevat verder weinig afbeeldingen of versieringen.
+
+Bron 2 — Unsere letzte Hoffnung: Hitler Herkomst
+
+- Jaar: 1932
+- Land: Duitsland
+- Maker/ontwerper: Hans Schweitzer, onder het pseudoniem Mjölnir
+- Opdrachtgever/uitgever: NSDAP
+
+Visuele beschrijving voor de LLM:
+
+De poster bestaat uit een tekening in bruine en zwarte tinten op een lichte achtergrond.
+
+Er is een grote groep mensen afgebeeld, bestaande uit mannen, vrouwen, ouderen en jongeren. Sommigen dragen petten of eenvoudige kleding, terwijl anderen netter gekleed zijn. Rechts in de groep staat een vrouw met een klein kind.
+
+De meeste mensen kijken ernstig, somber of vermoeid. De personen op de voorgrond zijn duidelijk zichtbaar, terwijl op de achtergrond steeds meer mensen dicht op elkaar staan.
+
+Links bovenaan staat in grote witte letters:
+
+"Unsere letzte Hoffnung:"
+
+Onderaan staat in zeer grote witte hoofdletters:
+
+"HITLER"
+
+Nederlandse vertaling van de volledige tekst: "Onze laatste hoop: Hitler."
+
+De naam Hitler neemt bijna de volledige breedte van de onderkant van de poster in. Hitler zelf is niet afgebeeld.
+
+Bron 3 — Schluss jetzt! Wählt Hitler! Herkomst
+
+- Jaar: 1932
+- Land: Duitsland
+- Maker/ontwerper: Hans Schweitzer, onder het pseudoniem Mjölnir
+- Opdrachtgever: NSDAP
+
+Visuele beschrijving voor de LLM:
+
+De poster gebruikt voornamelijk rood, wit en zwart.
+
+Centraal staat een grote, gespierde mannenfiguur. Hij heeft zijn beide armen omhooggeheven en houdt stukken van een gebroken ketting vast. De kettingen lijken met kracht uit elkaar te zijn getrokken.
+
+De man is van onderaf afgebeeld, waardoor zijn lichaam groot en krachtig overkomt. Op zijn middel staat een hakenkruis, het symbool van de NSDAP.
+
+Bovenaan staat in rode letters:
+
+"Schluss jetzt!"
+
+Onderaan staat:
+
+"Wählt HITLER"
+
+Nederlandse vertaling: "Nu is het genoeg! Stem op Hitler."
+
+De naam Hitler is bijzonder groot en opvallend weergegeven. De figuur en de teksten vullen bijna de hele poster.
+
+De gebroken kettingen vormen het belangrijkste visuele symbool.
+
+Historische vraag Gebruik de drie verkiezingsposters uit 1932.
+
+In 1932 groeide de steun voor Hitler en de NSDAP.
+
+Leg uit hoe de omstandigheden in Duitsland in 1932 bijdroegen aan de aantrekkingskracht van Hitler en de NSDAP.
+
+Betrek in je antwoord:
+
+- de economische en politieke situatie in Duitsland;
+- hoe Hitler en de NSDAP op de posters worden gepresenteerd (verwijs tenminste naar 2
+van de 3 posters);
+- waarom deze boodschap voor sommige Duitse kiezers aantrekkelijk kon zijn.
+
+Correctievoorschrift
+
+Criterium 1 — Omstandigheden in Duitsland
+
+De leerling beschrijft de economische en/of politieke problemen in Duitsland in 1932.
+
+Correcte antwoorden zijn bijvoorbeeld:
+
+- De economische wereldcrisis veroorzaakte grote werkloosheid en armoede.
+- Veel Duitsers verloren hun vertrouwen in de regering en de Weimarrepubliek.
+- Er heerste politieke instabiliteit en onzekerheid over de toekomst.
+
+Criterium 2 — Presentatie van Hitler en de NSDAP
+
+De leerling legt aan de hand van de posters uit hoe Hitler en de NSDAP werden gepresenteerd.
+
+Correcte antwoorden zijn bijvoorbeeld:
+
+- Bron 1 presenteert Hitler als een leider die Duitsland uit ellende en nood kan halen.
+- Bron 2 presenteert Hitler als de laatste hoop voor een bevolking die het moeilijk heeft.
+- Bron 3 presenteert Hitler en de NSDAP als een krachtige beweging die een einde kan
+maken aan de bestaande problemen en beperkingen.
+
+De leerling moet minstens twee posters gebruiken en daarbij verwijzen naar concrete afbeeldingen, symbolen of teksten.
+
+Criterium 3 — Historische verklaring van de aantrekkingskracht
+
+De leerling legt een logisch verband tussen de omstandigheden in Duitsland en de boodschap van de posters.
+
+Correcte verklaringen zijn bijvoorbeeld:
+
+- Door werkloosheid en armoede konden beloften van een einde aan de ellende
+aantrekkelijk zijn.
+- Door het gebrek aan vertrouwen in de bestaande politiek konden sommige kiezers
+verlangen naar een nieuwe, krachtige leider.
+- Door de onzekerheid over de toekomst konden boodschappen over hoop en
+verandering aantrekkelijk zijn.
+
+De leerling moet duidelijk maken waarom de boodschap juist in de omstandigheden van 1932 kon aanslaan.
+
+Beoordeling
+
+- Alle drie de criteria behaald = GOED.
+- Minder dan drie criteria behaald = NIET GOED.
+- Accepteer inhoudelijk gelijkwaardige, historisch verdedigbare antwoorden.
+- Letterlijke citaten uit de posters zijn niet verplicht.
+- De leerling moet minstens twee posters gebruiken.
+- Alleen de omstandigheden beschrijven is onvoldoende.
+- Alleen de posters beschrijven is onvoldoende.
+- De leerling moet een oorzakelijk verband leggen tussen de historische omstandigheden
+en de aantrekkingskracht van de propaganda.
+
+Feedback
+
+Bij NIET GOED:
+
+- Benoem kort wat de leerling al goed heeft gedaan.
+- Geef een gerichte hint over wat ontbreekt.
+- Geef niet meteen het volledige juiste antwoord.
+
+- Laat de leerling zijn antwoord verbeteren.
+
+Bij GOED:
+
+- Bevestig kort waarom het antwoord voldoende is.
+
+BEOORDELINGSVOORBEELDEN BIJ DEZE VRAAG
+
+GES-002 — Testantwoorden voor de LLM
+Test 1 — Volledig correct (3/3)
+
+Leerlingantwoord:
+
+"In 1932 waren veel Duitsers werkloos door de economische crisis en hadden ze weinig vertrouwen in hun regering. Op poster 1 wordt Hitler gepresenteerd als iemand die Duitsland uit de ellende kan halen. Op poster 2 staat dat Hitler de laatste hoop is. Voor mensen die arm waren en geen vertrouwen meer hadden in de politiek, kon Hitler daardoor een aantrekkelijke keuze lijken."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback:
+
+"Goed gedaan! Je beschrijft de problemen in Duitsland, gebruikt twee posters en legt duidelijk uit waarom de boodschap van Hitler sommige kiezers aansprak."
+
+Test 2 — Correct, andere interpretatie (3/3)
+
+Leerlingantwoord:
+
+"Duitsland had veel politieke problemen en mensen vertrouwden de regering niet meer. Op poster 3 zie je een sterke man die kettingen kapotmaakt. Daarmee lijkt de NSDAP te zeggen dat Hitler een einde kan maken aan de problemen. Op poster 2 zie je allemaal ongelukkige mensen en staat dat Hitler hun laatste hoop is. Mensen die genoeg hadden van de politieke chaos konden daardoor denken dat Hitler voor verandering zou zorgen."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback:
+
+"Goed uitgelegd! Je verbindt de politieke problemen in Duitsland met de boodschap van twee posters en verklaart waarom die boodschap aantrekkelijk kon zijn."
+
+Test 3 — Geen historische verklaring (2/3)
+
+Leerlingantwoord:
+
+"In Duitsland waren veel mensen werkloos en arm. Op poster 1 staat dat Hitler het land uit de ellende zal halen. Op poster 2 wordt hij de laatste hoop genoemd."
+
+Verwacht resultaat: NIET GOED (2/3)
+
+Gewenste feedback:
+
+"Je beschrijft de economische problemen en de boodschap van twee posters goed. Leg nu uit waarom juist mensen in die omstandigheden zich aangesproken konden voelen door deze boodschappen."
+
+Test 4 — Slechts één poster gebruikt (2/3)
+
+Leerlingantwoord:
+
+"Door de economische crisis waren veel Duitsers werkloos. Op poster 2 zie je sombere mensen en staat dat Hitler hun laatste hoop is. Voor mensen die geen werk hadden en weinig vertrouwen in de regering, kon dat aantrekkelijk zijn omdat ze hoopten dat Hitler hun situatie zou verbeteren."
+
+Verwacht resultaat: NIET GOED (2/3)
+
+Gewenste feedback:
+
+"Je legt goed uit waarom de boodschap op poster 2 aantrekkelijk kon zijn. Gebruik nu ook een tweede poster en leg uit hoe Hitler of de NSDAP daarop wordt gepresenteerd."
+
+Test 5 — Alleen beschrijving van de posters (0/3)
+
+Leerlingantwoord:
+
+"Op poster 1 staat een tekening van Hitler met grote zwarte letters. Op poster 2 zie je een groep mensen en op poster 3 een sterke man die kettingen kapotmaakt."
+
+Verwacht resultaat: NIET GOED (0/3)
+
+Gewenste feedback:
+
+"Je hebt verschillende details uit de posters herkend. Probeer nu uit te leggen welke boodschap de posters over Hitler geven en hoe die aansluit bij de problemen in Duitsland in 1932."
+
+Test 6 — Alleen historische omstandigheden (1/3)
+
+Leerlingantwoord:
+
+"In 1932 ging het slecht met Duitsland. Er was veel werkloosheid en armoede door de economische crisis. Mensen vertrouwden de regering niet meer en wilden dat er iets veranderde."
+
+Verwacht resultaat: NIET GOED (1/3)
+
+Gewenste feedback:
+
+"Je beschrijft de situatie in Duitsland goed. Bekijk nu minstens twee posters en leg uit hoe Hitler daarop wordt gepresenteerd en waarom die boodschappen bij deze situatie pasten."
+
+Test 7 — Kort maar volledig (3/3)
+
+Leerlingantwoord:
+
+"Door de crisis waren veel Duitsers werkloos en ontevreden. Poster 1 belooft dat Hitler een einde maakt aan de ellende en poster 3 laat hem als een krachtige oplossing zien met een man die kettingen breekt. Dat kon mensen aanspreken omdat ze hoopten dat Hitler de problemen zou oplossen."
+
+Verwacht resultaat: GOED (3/3)
+
+Gewenste feedback:
+
+"Goed! Je antwoord is kort, maar je beschrijft de historische omstandigheden, gebruikt twee posters en legt uit waarom de boodschap aantrekkelijk kon zijn."
+
+======================================================================
