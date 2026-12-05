@@ -237,7 +237,7 @@ public class HistoryUIController : MonoBehaviour
         bool answerCorrect = false;
 
         // Antwoord inleveren
-        submitAnswer.clicked += () =>
+        submitAnswer.clicked += async () =>
         {
             string answer = answerInput.value.Trim();
 
@@ -250,19 +250,55 @@ public class HistoryUIController : MonoBehaviour
 
             Debug.Log("Antwoord ingeleverd: " + answer);
 
-            Debug.Log("Gebruikte observaties: " +
-                string.Join(", ", selectedObservations));
+            // Knoppen tijdelijk uitschakelen
+            submitAnswer.SetEnabled(false);
+            backToQuestion.SetEnabled(false);
+            answerInput.SetEnabled(false);
 
-            // Tijdelijke beoordeling
-            int result = Random.Range(0, 2);
+            string oudeKnoptekst = submitAnswer.text;
+            submitAnswer.text = "AI kijkt je antwoord na...";
 
-            if (result == 1)
+            LLMGeschiedenis.Beoordeling beoordeling;
+
+            try
             {
-                answerCorrect = true;
+                // Antwoord en lesdocument naar de AI sturen
+                beoordeling = await LLMGeschiedenis.Nakijken(
+                    "Lesmateriaal/GES001",
+                    answer
+                );
+
+                if (this == null) return;
+
+                answerCorrect = beoordeling.correct;
             }
-            else
+            catch (System.Exception e)
             {
-                answerCorrect = false;
+                if (this == null) return;
+
+                Debug.LogError(e.Message);
+
+                feedbackStatus.text = "Nakijken niet gelukt";
+                feedbackText.text = "Probeer het opnieuw. " + e.Message;
+
+                backFeedback.style.display = DisplayStyle.Flex;
+                retryButton.text = "Terug naar wereldkaart →";
+
+                answerScreen.style.display = DisplayStyle.None;
+                feedbackScreen.style.display = DisplayStyle.Flex;
+
+                return;
+            }
+            finally
+            {
+                if (this != null)
+                {
+                    submitAnswer.SetEnabled(true);
+                    backToQuestion.SetEnabled(true);
+                    answerInput.SetEnabled(true);
+
+                    submitAnswer.text = oudeKnoptekst;
+                }
             }
 
             // Antwoord en resultaat opslaan
@@ -275,10 +311,8 @@ public class HistoryUIController : MonoBehaviour
             {
                 feedbackStatus.text = "Voldoende!";
 
-                feedbackText.text =
-                    "Je hebt deze vraag succesvol afgerond. " +
-                    "Je hebt Midden-Europa veroverd.\n\n" +
-                    "Dit is een gesimuleerde beoordeling.";
+                feedbackText.text = beoordeling.feedback +
+                    "\n\nJe hebt Midden-Europa veroverd.";
 
                 if (!HistoryProgress.completedQuestions.Contains(regionId))
                 {
@@ -287,34 +321,20 @@ public class HistoryUIController : MonoBehaviour
 
                 backFeedback.style.display = DisplayStyle.None;
 
-                retryButton.text = "Terug naar wereldkaart →";
-
                 Debug.Log("Vraag succesvol afgerond: " + regionId);
             }
             else
             {
                 feedbackStatus.text = "Onvoldoende";
 
-                feedbackText.text =
-                    "Je antwoord is nog niet voldoende. " +
-                    "Probeer je antwoord te verbeteren.\n\n" +
-                    "Dit is een gesimuleerde beoordeling.";
+                feedbackText.text = beoordeling.feedback;
 
                 backFeedback.style.display = DisplayStyle.Flex;
-
-                retryButton.text = "Terug naar wereldkaart →";
 
                 Debug.Log("Vraag niet succesvol afgerond: " + regionId);
             }
 
-            Debug.Log("Begonnen vragen: " +
-                string.Join(", ", HistoryProgress.startedQuestions));
-
-            Debug.Log("Afgeronde vragen: " +
-                string.Join(", ", HistoryProgress.completedQuestions));
-
-            Debug.Log("Aantal ingediende antwoorden: " +
-                HistoryProgress.submittedAnswers.Count);
+            retryButton.text = "Terug naar wereldkaart →";
 
             answerScreen.style.display = DisplayStyle.None;
             feedbackScreen.style.display = DisplayStyle.Flex;
