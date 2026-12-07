@@ -1,0 +1,202 @@
+Grootheden en eenheden 
+
+ 
+
+Grootheid 
+	
+
+Eenheid 
+
+Volume (V) = Kubieke centimeter (cm3) of Liter (L) 
+
+Massa (m) = Kilogram (kg) of Gram (g) 
+
+Dichtheid (ρ) = Gram per kubieke centimeter (g/cm3) 
+
+Lengte (l) = Meter (m) 
+
+Breedte (b) = Meter (m) 
+
+Hoogte (h) = Meter (m) 
+
+Trillingstijd (T) = Seconden (s) 
+
+Frequentie (f) = Hertz (Hz) 
+
+Energie (E) = Kilowattuur (kWh) 
+
+Vermogen (P) = Watt (W) of kilowatt (kW) 
+
+Tijd (t) = Seconden (s) of uur (h) 
+
+Energiekosten  = Euro (€) 
+
+Energieprijs  = Euro (€) 
+
+ 
+
+Verdere toelichting 
+
+De eenheden hangen samen met elkaar. Welke eenheid je gebruikt heeft dus te maken met wat je hebt of wat je wilt uitrekenen. Als je de dichtheid wilt berekenen komt die altijd in Gram per kubieke centimeter (g/cm3). Dus als je de formule voor dichtheid gebruikt rho = m/V moeten de eenheden kloppen. Dus in dit geval moet de massa (m) in gram (g) en het volume (V) in Kubieke centimeter (cm3). Dit kan per vraag verschillen. In de vraag kan soms staan in welke eenheden je iets moet uitrekenen. Je kan bijvoorbeeld de dichtheid (rho) ook uitrekenen in kilogram per kubieke meter kg/m3. Dit is alleen niet de standaard dus dit moet alleen als dit in de vraag benoemd wordt. Vaak moeten eenheden omgerekend worden. Dit wordt verwacht dat de leerling dit zelf kan en ook doet. 
+ 
+
+Vraag 1 
+
+We hebben een blokje ijzer van 30 cm3. Dit blokje weegt 231 gram. Bereken de dichtheid van ijzer. 
+
+ 
+
+Antwoord vraag 1 
+
+Gegevens: Volume (V) = 30 cm3 
+
+                       Massa (m) = 231 g 
+
+Gevraagd: Dichtheid (ρ) = ? 
+
+Formule: rho = m/V 
+
+Oplossing: rho = 231/30 
+
+                       rho = 7,7 g/cm3. 
+
+ 
+
+ 
+
+Vraag 2 
+
+We hebben een blokje lood van 30 cm3. De dichtheid van lood is 11,3 g/cm3. Bereken de massa van het blokje lood. 
+
+ 
+
+Antwoord vraag 2 
+
+Gegevens: Volume (V) = 30 cm3 
+
+                        Dichtheid (rho) = 11,3 g/cm3 
+
+Gevraagd: Massa (m) = ? 
+
+Formule: m = rho x V 
+
+Oplossing: m = 11,3 x 30 
+
+                       m = 339 g. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Vraag 3 
+
+We hebben een blokje goud met een lengte, breedte en hoogte van 0,75 cm. De massa van het blokje goud is 0,00825 kilogram. Bereken de dichtheid van het blokje goud. 
+
+ 
+
+Antwoord vraag 3 
+
+Gegevens: Lengte (l) = 0,75 cm 
+
+                       Breedte (b) = 0,75 cm 
+
+                       Hoogte (h) = 0,75 cm 
+
+                       Massa (m) = 0,00825 kg 
+
+Gevraagd: Dichtheid (ρ) = ? 
+
+Formule: V = l x b x h 
+
+                     Rho = m/V 
+
+oplossing: V = 0,75 x 0,75 x 0,75 
+
+                      V = 0,42 cm3 
+
+                      0,00825 kg = 8,25 g 
+
+                      rho = 8,25/0,42 
+
+                      rho = 19,64 g/cm3 
+
+ 
+
+ 
+
+ 
+ 
+
+Vraag 4 
+
+Een slinger heeft een periode van T = 0.5s 
+Bereken de frequentie f. 
+
+ 
+
+Antwoord vraag 4 
+
+Gegevens: T = 0,5s 
+
+Gevraagd: f = ? 
+
+Formule: f = 1/T 
+
+Oplossing: f = 1/0,5 
+
+                       f = 2 Hz 
+
+ 
+
+ 
+
+Vraag 5 
+
+Een televisie van 0,120 kW staat 5 uur aan. 
+Bereken de gebruikte energie. 
+
+ 
+
+Antwoord vraag 5 
+
+Gegevens: P = 0,120 kW 
+
+                        t = 5 uur 
+
+Gevraagd: E = ? 
+
+Formule: E = P x t 
+
+Oplossing: E = 0,120 x 5 = 0,6 kWh  
+
+ 
+
+ 
+
+ 
+ 
+
+Vraag 6 
+
+Een magnetron van verbruikt 0,45 kWh aan energie. De prijs van elektriciteit is € 0,30 per kWh. 
+Bereken de energiekosten. 
+
+ 
+
+ 
+
+Antwoord vraag 6 
+
+Gegevens: E = 0,45 kWh 
+
+                       Energieprijs = € 0,30 per kWh 
+
+Gevraagd: Energiekost = ? 
+
+Formule: Energiekost = energie (E) x energieprijs 
+
+Oplossing: Energiekost = 0,45 x 0,30 = € 0,135 
