@@ -73,9 +73,3 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
-
-
-
-# LLMUnity downloaded native libraries
-/Assets/StreamingAssets/LlamaLib-*/
-/Assets/StreamingAssets/LlamaLib-*.meta
