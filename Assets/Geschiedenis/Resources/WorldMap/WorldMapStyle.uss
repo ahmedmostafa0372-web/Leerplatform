@@ -46,3 +46,15 @@
 .leader-line { flex-direction: row; justify-content: space-between; margin-bottom: 8px; font-size: 15px; }
 .leader-track { height: 11px; }
 .leader-footnote { color: #8497b6; font-size: 11px; margin-top: 8px; }
+.eduverse-logo {
+    background-image: url("/Assets/Geschiedenis/Resources/EduverseLogo.png");
+    -unity-background-scale-mode: scale-to-fit;
+
+    width: 100%;
+    height: 60px;
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+
+    flex-shrink: 0;
+}

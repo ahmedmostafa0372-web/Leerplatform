@@ -2,7 +2,7 @@
   <Style src="project://database/Assets/Geschiedenis/UI/Geschiedenis.uss?fileID=7433441132597879392&amp;guid=4d9aa520c5028a84ba6e0e52abfaa3df&amp;type=3#Geschiedenis" />
   <ui:VisualElement name="app" class="app">
     <ui:VisualElement name="sidebar" class="sidebar">
-      <ui:Label text="▣  LeerPlatform" class="brand" />
+      <ui:VisualElement name="eduverse-logo" class="eduverse-logo"/>
       <ui:VisualElement class="nav-list">
         <ui:Label text="⌂  Home" class="nav-item" />
         <ui:Label text="✎  Oefenen" class="nav-item nav-active" />
