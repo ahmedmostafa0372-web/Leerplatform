@@ -15,8 +15,13 @@ public class stateMachine : MonoBehaviour
     public Canvas practiceCanvas;
     public GraphicRaycaster practiceCaster;
     public PracticeController practice;
-
-
+    public Canvas testCanvas;
+    public GraphicRaycaster testCaster;
+    public Canvas memoryCanvas;
+    public GraphicRaycaster memoryCaster;
+    public MemoryController memory;
+    public ListCreator creator;
+    public TestController test;
     public ListOverview overview;
     public ListDetail detail;
 
@@ -37,6 +42,10 @@ public class stateMachine : MonoBehaviour
         flashcardCaster.enabled = false;
         practiceCanvas.enabled = false;
         practiceCaster.enabled = false;
+        testCanvas.enabled = false;
+        testCaster.enabled = false;
+        memoryCanvas.enabled = false;
+        memoryCaster.enabled = false;
     }
 
     public void StateMachine(string state)
@@ -55,6 +64,7 @@ public class stateMachine : MonoBehaviour
                 DisableAll();
                 makeListCanvas.enabled = true;
                 makeListCaster.enabled = true;
+                creator.StartNew();
                 break;
 
             case "onList":
@@ -69,6 +79,27 @@ public class stateMachine : MonoBehaviour
                 practiceCanvas.enabled = true;
                 practiceCaster.enabled = true;
                 practice.StartSession();
+                break;
+
+            case "test":
+                DisableAll();
+                testCanvas.enabled = true;
+                testCaster.enabled = true;
+                test.StartTest();
+                break;
+
+            case "memory":
+                DisableAll();
+                memoryCanvas.enabled = true;
+                memoryCaster.enabled = true;
+                memory.StartGame();
+                break;
+
+            case "editList":
+                DisableAll();
+                makeListCanvas.enabled = true;
+                makeListCaster.enabled = true;
+                creator.StartEdit();
                 break;
         }
 
