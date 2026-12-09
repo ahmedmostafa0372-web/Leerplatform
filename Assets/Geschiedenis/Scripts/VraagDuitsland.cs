@@ -239,6 +239,7 @@ public class VraagDuitsland : MonoBehaviour
             questionScreen.style.display = DisplayStyle.Flex;
         };
 
+
         // Antwoord beoordelen en voortgang opslaan
         VisualElement feedbackScreen = root.Q<VisualElement>("screen-feedback");
         Button submitAnswer = root.Q<Button>("submit-answer");
@@ -246,57 +247,123 @@ public class VraagDuitsland : MonoBehaviour
         Button retryButton = root.Q<Button>("retry-button");
         Label feedbackStatus = root.Q<Label>("feedback-status");
         Label feedbackText = root.Q<Label>("feedback-text");
-        submitAnswer.clicked += () =>
+
+        submitAnswer.clicked += async () =>
         {
             string answer = answerInput.value.Trim();
+
             if (string.IsNullOrEmpty(answer))
             {
                 Debug.Log("Het antwoord is leeg.");
                 answerInput.Focus();
                 return;
             }
-            // Tijdelijke willekeurige beoordeling, later vervangen door de LLM
-            int result = Random.Range(0, 2);
-            bool answerCorrect = false;
-            if (result == 1)
+
+            Debug.Log("Antwoord ingeleverd: " + answer);
+
+            // Knoppen tijdelijk uitschakelen
+            submitAnswer.SetEnabled(false);
+            backToQuestion.SetEnabled(false);
+            answerInput.SetEnabled(false);
+
+            string oudeKnoptekst = submitAnswer.text;
+            submitAnswer.text = "AI kijkt je antwoord na...";
+
+            LLMGeschiedenis.Beoordeling beoordeling;
+            bool answerCorrect;
+
+            try
             {
-                answerCorrect = true;
+                // Antwoord en lesdocument naar de AI sturen
+                beoordeling = await LLMGeschiedenis.Nakijken(
+                    "Lesmateriaal/GES002",
+                    answer
+                );
+
+                if (this == null) return;
+
+                answerCorrect = beoordeling.correct;
             }
+            catch (System.Exception e)
+            {
+                if (this == null) return;
+
+                Debug.LogError(e.Message);
+
+                feedbackStatus.text = "Nakijken niet gelukt";
+                feedbackText.text = "Probeer het opnieuw. " + e.Message;
+
+                backFeedback.style.display = DisplayStyle.Flex;
+                retryButton.text = "Terug naar wereldkaart →";
+
+                answerScreen.style.display = DisplayStyle.None;
+                feedbackScreen.style.display = DisplayStyle.Flex;
+
+                return;
+            }
+            finally
+            {
+                if (this != null)
+                {
+                    submitAnswer.SetEnabled(true);
+                    backToQuestion.SetEnabled(true);
+                    answerInput.SetEnabled(true);
+
+                    submitAnswer.text = oudeKnoptekst;
+                }
+            }
+
+            // Antwoord en resultaat opslaan
             HistoryProgress.submittedQuestions.Add(regionId);
             HistoryProgress.submittedAnswers.Add(answer);
             HistoryProgress.answerResults.Add(answerCorrect);
-            Debug.Log("Antwoord ingeleverd: " + answer);
-            Debug.Log("Gebruikte observaties: " + string.Join(", ", selectedObservations));
+
+            // Feedback weergeven
             if (answerCorrect)
             {
                 feedbackStatus.text = "Voldoende!";
-                feedbackText.text = "Je hebt deze vraag succesvol afgerond. Je hebt Duitsland veroverd.\n\nDit is een gesimuleerde beoordeling.";
+
+                feedbackText.text = beoordeling.feedback +
+                    "\n\nJe hebt Duitsland veroverd.";
+
                 if (!HistoryProgress.completedQuestions.Contains(regionId))
                 {
                     HistoryProgress.completedQuestions.Add(regionId);
                 }
+
                 backFeedback.style.display = DisplayStyle.None;
+
+                Debug.Log("Vraag succesvol afgerond: " + regionId);
             }
             else
             {
                 feedbackStatus.text = "Onvoldoende";
-                feedbackText.text = "Probeer je antwoord te verbeteren.\n\nDit is een gesimuleerde beoordeling; je antwoord is nog niet inhoudelijk gecontroleerd.";
+
+                feedbackText.text = beoordeling.feedback;
+
                 backFeedback.style.display = DisplayStyle.Flex;
+
+                Debug.Log("Vraag niet succesvol afgerond: " + regionId);
             }
+
             retryButton.text = "Terug naar wereldkaart →";
-            Debug.Log("Begonnen vragen: " + string.Join(", ", HistoryProgress.startedQuestions));
-            Debug.Log("Afgeronde vragen: " + string.Join(", ", HistoryProgress.completedQuestions));
-            Debug.Log("Aantal ingediende antwoorden: " + HistoryProgress.submittedAnswers.Count);
+
             answerScreen.style.display = DisplayStyle.None;
             feedbackScreen.style.display = DisplayStyle.Flex;
         };
+
+        // Antwoord aanpassen
         backFeedback.clicked += () =>
         {
             feedbackScreen.style.display = DisplayStyle.None;
             answerScreen.style.display = DisplayStyle.Flex;
         };
+
+        // Terug naar de wereldkaart
         retryButton.clicked += () =>
         {
+            Debug.Log("Terug naar de wereldkaart");
+
             SceneManager.LoadScene("Wereldkaart");
         };
     }

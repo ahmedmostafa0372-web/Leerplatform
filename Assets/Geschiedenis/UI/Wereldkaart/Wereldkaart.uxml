@@ -2,7 +2,7 @@
     <Style src="Wereldkaart.uss" />
     <ui:VisualElement name="app" class="app">
         <ui:VisualElement class="sidebar">
-            <ui:Label text="▣  LeerPlatform" class="brand" />
+            <ui:VisualElement name="eduverse-logo" class="eduverse-logo"/>
             <ui:Label text="⌂  Home" class="nav-item" />
             <ui:Label text="✎  Oefenen" class="nav-item nav-active" />
             <ui:Label text="▥  Voortgang" class="nav-item" />

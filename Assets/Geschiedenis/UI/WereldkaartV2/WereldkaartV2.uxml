@@ -2,10 +2,7 @@
     <Style src="project://database/Assets/Geschiedenis/Resources/WorldMap/WorldMapStyle.uss?fileID=7433441132597879392&amp;guid=078e38e5189c18847af88a8b2d355577&amp;type=3#WorldMapStyle"/>
     <ui:VisualElement name="world-app" class="world-app">
         <ui:VisualElement class="sidebar">
-            <ui:VisualElement class="brand-row">
-                <ui:Label text="◈" class="brand-icon"/>
-                <ui:Label text="LeerPlatform" class="brand-text"/>
-            </ui:VisualElement>
+            <ui:VisualElement name="eduverse-logo" class="eduverse-logo"/>
             <ui:VisualElement class="nav-block">
                 <ui:Label text="⌂    Home" class="nav-item"/>
                 <ui:Label text="◎    Verover de Wereld" class="nav-item nav-active"/>

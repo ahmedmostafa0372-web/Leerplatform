@@ -168,3 +168,16 @@
     -unity-font-style: bold;
     -unity-text-align: middle-left;
 }
+
+.eduverse-logo {
+    background-image: url("/Assets/Geschiedenis/Resources/EduverseLogo.png");
+    -unity-background-scale-mode: scale-to-fit;
+
+    width: 100%;
+    height: 60px;
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+
+    flex-shrink: 0;
+}

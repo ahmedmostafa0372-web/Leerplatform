@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 08da7f9eb4d332a4cbc0b19f81da40d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4952006563910647746
+    second: EduverseLogo_0
+  - first:
+      213: -4166793931327877354
+    second: EduverseLogo_1
+  - first:
+      213: 2524742914400430523
+    second: EduverseLogo_2
+  - first:
+      213: 3498590857290404388
+    second: EduverseLogo_3
+  - first:
+      213: 7923671312109309661
+    second: EduverseLogo_4
+  - first:
+      213: -3766141263879863448
+    second: EduverseLogo_5
+  - first:
+      213: 733914394708519657
+    second: EduverseLogo_6
+  - first:
+      213: 6334004882119748381
+    second: EduverseLogo_7
+  - first:
+      213: 5674542062375658836
+    second: EduverseLogo_8
+  - first:
+      213: 257137960080466540
+    second: EduverseLogo_9
+  - first:
+      213: 792707485540752101
+    second: EduverseLogo_10
+  - first:
+      213: 9069534666847322139
+    second: EduverseLogo_11
+  - first:
+      213: -4458742723774011548
+    second: EduverseLogo_12
+  - first:
+      213: -6162688805155221003
+    second: EduverseLogo_13
+  - first:
+      213: -3019248780105484671
+    second: EduverseLogo_14
+  - first:
+      213: 8484591179647319518
+    second: EduverseLogo_15
+  - first:
+      213: 2363406988386247565
+    second: EduverseLogo_16
+  - first:
+      213: 5453596201809969275
+    second: EduverseLogo_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EduverseLogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 695
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cffb47abbf09b440800000000000000
+      internalID: 4952006563910647746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 598
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fc2fefef29c26c0800000000000000
+      internalID: -4166793931327877354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 35
+        width: 1441
+        height: 574
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9a502dd40b90320800000000000000
+      internalID: 2524742914400430523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 538
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422593f29dd7d8030800000000000000
+      internalID: 3498590857290404388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_4
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 474
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde8a33b31986fd60800000000000000
+      internalID: 7923671312109309661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_5
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 265
+        width: 6
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8630080797afbbbc0800000000000000
+      internalID: -3766141263879863448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_6
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eaa528e0436f2a00800000000000000
+      internalID: 733914394708519657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_7
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 192
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b665c91e7e6e750800000000000000
+      internalID: 6334004882119748381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_8
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 176
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455e9e2d0f500ce40800000000000000
+      internalID: 5674542062375658836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 178
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c626dd0cc99819300800000000000000
+      internalID: 257137960080466540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_10
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 166
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea13761243400b00800000000000000
+      internalID: 792707485540752101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 103
+        width: 14
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10868f1ab57ddd70800000000000000
+      internalID: 9069534666847322139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_12
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 101
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467a79cbd1d5f12c0800000000000000
+      internalID: -4458742723774011548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_13
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 138
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1527bde2bb97aa0800000000000000
+      internalID: -6162688805155221003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_14
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 81
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186f74d2b397916d0800000000000000
+      internalID: -3019248780105484671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_15
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 51
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd7a4f79b25fb570800000000000000
+      internalID: 8484591179647319518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_16
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 49
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83207252228cc020800000000000000
+      internalID: 2363406988386247565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EduverseLogo_17
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 62
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b708d45e9d01fab40800000000000000
+      internalID: 5453596201809969275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EduverseLogo_0: 4952006563910647746
+      EduverseLogo_1: -4166793931327877354
+      EduverseLogo_10: 792707485540752101
+      EduverseLogo_11: 9069534666847322139
+      EduverseLogo_12: -4458742723774011548
+      EduverseLogo_13: -6162688805155221003
+      EduverseLogo_14: -3019248780105484671
+      EduverseLogo_15: 8484591179647319518
+      EduverseLogo_16: 2363406988386247565
+      EduverseLogo_17: 5453596201809969275
+      EduverseLogo_2: 2524742914400430523
+      EduverseLogo_3: 3498590857290404388
+      EduverseLogo_4: 7923671312109309661
+      EduverseLogo_5: -3766141263879863448
+      EduverseLogo_6: 733914394708519657
+      EduverseLogo_7: 6334004882119748381
+      EduverseLogo_8: 5674542062375658836
+      EduverseLogo_9: 257137960080466540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
